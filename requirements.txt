@@ -1,0 +1,5 @@
+tensorflow>=2.16
+gradio>=4.0
+opencv-python>=4.8
+mtcnn>=0.1.1
+numpy>=1.24
